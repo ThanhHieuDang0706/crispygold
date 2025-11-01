@@ -1,6 +1,6 @@
 namespace GoldPrice.Api;
 
-public class Constants
+public static class GoldPriceConstants
 {
-    
+    public const int ScraperWorkerIntervalInMinutes = 5;
 }

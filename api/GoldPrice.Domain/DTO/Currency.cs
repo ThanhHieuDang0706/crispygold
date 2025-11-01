@@ -1,6 +1,6 @@
 using System.Text.Json.Serialization;
 
-namespace GoldPrice.DataAccess.Models;
+namespace GoldPrice.Domain.DTO;
 
 public enum Currency
 {

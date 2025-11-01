@@ -1,0 +1,6 @@
+@GoldPrice.Api_HostAddress = http://localhost:5281
+
+GET {{GoldPrice.Api_HostAddress}}//
+Accept: application/json
+
+###

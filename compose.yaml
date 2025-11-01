@@ -1,0 +1,7 @@
+﻿services:
+  goldprice.api:
+    image: goldprice.api
+    build:
+      context: .
+      dockerfile: api/GoldPrice.Api/Dockerfile
+

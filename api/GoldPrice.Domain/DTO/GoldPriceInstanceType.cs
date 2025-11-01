@@ -1,6 +1,6 @@
 using System.Text.Json.Serialization;
 
-namespace GoldPrice.Api.Models;
+namespace GoldPrice.Domain.DTO;
 public enum GoldPriceInstanceType
 {
     [JsonStringEnumMemberName("Buy")]

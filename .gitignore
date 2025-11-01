@@ -1,7 +1,9 @@
-.DS_Store
-.env
-/node_modules/
-
-# React Router
-/.react-router/
-/build/
+# ignore build output
+dist/
+build/
+out/
+.next/
+.nuxt/
+obj/
+bin/
+.idea/
